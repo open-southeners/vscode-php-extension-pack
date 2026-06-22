@@ -22,11 +22,7 @@
     "Extension Packs"
   ],
   "extensionPack": [
-    "DEVSENSE.phptools-vscode",
-    "DEVSENSE.composer-php-vscode",
-    "open-southeners.laravel-pint",
-    "open-southeners.php-support-utils",
-    "calebporzio.better-phpunit",
+    "open-southeners.tusk-php",
     "xdebug.php-debug",
     "mikestead.dotenv",
     "vscode-icons-team.vscode-icons",
