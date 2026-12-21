@@ -44,6 +44,6 @@
     "deploy": "vsce publish --yarn"
   },
   "devDependencies": {
-    "vsce": "^2.9.2"
+    "@vscode/vsce": "^4.0.0"
   }
 }

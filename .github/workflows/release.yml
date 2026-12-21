@@ -8,18 +8,18 @@ on:
 
 permissions:
   contents: write
+  id-token: write
 
 jobs:
   release:
     runs-on: ubuntu-latest
     env:
-      VSCE_PAT: ${{ secrets.VSCE_PAT }}
       OVSX_PAT: ${{ secrets.OVSX_PAT }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
-          node-version: '20'
+          node-version: '22'
 
       - name: Validate release
         run: |
@@ -27,10 +27,6 @@ jobs:
           version=$(node -p "require('./package.json').version")
           if [ "$GITHUB_REF_TYPE" != tag ] || [ "${GITHUB_REF_NAME#v}" != "$version" ]; then
             echo "Release must run on a tag matching package.json version $version" >&2
-            exit 1
-          fi
-          if [ -z "$VSCE_PAT" ]; then
-            echo 'VSCE_PAT must be configured to publish to VS Marketplace' >&2
             exit 1
           fi
 
@@ -43,7 +39,7 @@ jobs:
         run: yarn vsce package --yarn --out extension.vsix
 
       - name: Publish to VS Marketplace
-        run: yarn vsce publish --packagePath extension.vsix
+        run: yarn vsce publish --packagePath extension.vsix --oidc
 
       - name: Publish to Open VSX
         if: ${{ env.OVSX_PAT != '' }}
