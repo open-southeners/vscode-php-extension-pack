@@ -14,7 +14,7 @@
   ],
   "publisher": "open-southeners",
   "icon": "icon.jpg",
-  "version": "3.0.0",
+  "version": "3.0.1",
   "engines": {
     "vscode": "^1.66.0"
   },

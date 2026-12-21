@@ -4,7 +4,7 @@ Essential extensions for general PHP development
 
 ## Which extensions are included?
 
-- Tusk PHP LSP [[Marketplace](https://marketplace.visualstudio.com/items?itemName=open-southeners.tusk-php)]
+- Tusk PHP LSP [[Marketplace](https://marketplace.visualstudio.com/items?itemName=open-southeners.tusk-php)] [<a href="vscode:extension/open-southeners.tusk-php">Open in VS Code</a>]
 - PHP Debug [[Marketplace](https://marketplace.visualstudio.com/items?itemName=xdebug.php-debug)] [[Github](https://github.com/xdebug/vscode-php-debug.git)]
 - DotENV [[Marketplace](https://marketplace.visualstudio.com/items?itemName=mikestead.dotenv)] [[Github](https://github.com/mikestead/vscode-dotenv.git)]
 - vscode-icons [[Marketplace](https://marketplace.visualstudio.com/items?itemName=vscode-icons-team.vscode-icons)] [[Github](https://github.com/vscode-icons/vscode-icons)]
