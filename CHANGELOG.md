@@ -6,6 +6,13 @@ Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how 
 
 ## [Unreleased]
 
+## [3.0.0] - 2026-12-21
+
+### Changed
+
+- Replaced PHP Tools with Tusk PHP LSP.
+- Removed Composer, Laravel Pint, PHP Support Utils, and Better PHPUnit from the pack. These extensions can still be installed separately.
+
 ## [2.0.0] - 2022-09-12
 
 ### Changed

@@ -4,11 +4,7 @@ Essential extensions for general PHP development
 
 ## Which extensions are included?
 
-- PHP Tools [[Marketplace](https://marketplace.visualstudio.com/items?itemName=DEVSENSE.phptools-vscode)]
-- Composer [[Marketplace](https://marketplace.visualstudio.com/items?itemName=DEVSENSE.composer-php-vscode)]
-- Laravel Pint [[Marketplace](https://marketplace.visualstudio.com/items?itemName=open-southeners.laravel-pint)] [[Github](https://github.com/open-southeners/vscode-laravel-pint.git)]
-- PHP Support Utils [[Marketplace](https://marketplace.visualstudio.com/items?itemName=open-southeners.php-support-utils)] [[Github](https://github.com/open-southeners/vscode-php-support-utils.git)]
-- Better PHPUnit [[Marketplace](https://marketplace.visualstudio.com/items?itemName=calebporzio.better-phpunit)] [[Github](https://github.com/calebporzio/better-phpunit.git)]
+- Tusk PHP LSP [[Marketplace](https://marketplace.visualstudio.com/items?itemName=open-southeners.tusk-php)]
 - PHP Debug [[Marketplace](https://marketplace.visualstudio.com/items?itemName=xdebug.php-debug)] [[Github](https://github.com/xdebug/vscode-php-debug.git)]
 - DotENV [[Marketplace](https://marketplace.visualstudio.com/items?itemName=mikestead.dotenv)] [[Github](https://github.com/mikestead/vscode-dotenv.git)]
 - vscode-icons [[Marketplace](https://marketplace.visualstudio.com/items?itemName=vscode-icons-team.vscode-icons)] [[Github](https://github.com/vscode-icons/vscode-icons)]
@@ -20,4 +16,4 @@ Essential extensions for general PHP development
 
 ## License
 
-This project is open-sourced software licensed under the [MIT license](LICENSE.md).
+This project is open-sourced software licensed under the [MIT license](LICENSE).
